@@ -1,0 +1,19 @@
+{
+  "name": "Mobile Almas | محاسبه هوشمند اقساط",
+  "short_name": "Mobile Almas",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3fbfa",
+  "theme_color": "#071b20",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
